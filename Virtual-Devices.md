@@ -51,4 +51,4 @@ docker run -it --mac-address <MAC_ADDRESS_HERE> --ipc=host --net=host -e DISPLAY
 Similar to the MAC address, each device should have a unique discriminator. Because the virtual devices implemented in the Docker container, are regarded as test devices, they use the test parameters as defined in [`TestOnlyCommissionableDataProvider.h`](https://github.com/project-chip/connectedhomeip/blob/309e9f1afc989cea5927063d8a592e5eecb0b3ea/src/include/platform/TestOnlyCommissionableDataProvider.h). Therefore for each virtual device, we need to alter the default test discriminator which is set on line 38 (as shown below).
 
 
-![Device Discriminator Value](https://github.com/SPLICE-project/MatterInSPLICE/blob/3ee32ef532bd230497d4e1d8593cbffab57c44a1/docs/images/device_discriminator.png)
+![Matter Test Device Discriminator](https://github.com/SPLICE-project/matter-testbed/assets/46112939/2c975d95-da5a-434f-8c23-64acb2e4b1ed)
